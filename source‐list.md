@@ -4,9 +4,13 @@ https://www.4spaces.org/3332.html
 
 # app
 fongmi
+下载
+http://www.j9p.com/azrj/583019.html
 接口配置
 http://pandown.pro/tvbox/tvbox.json
-
+https://ghproxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json；
+https://ghproxy.com/raw.githubusercontent.com/lm317379829/PyramidStore/pyramid/py.json；
+https://dxawi.github.io/0/0.json
 
 影视仓
 下载
