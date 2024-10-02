@@ -6,7 +6,7 @@ https://www.4spaces.org/3332.html
 fongmi
 ## 下载
 * ok版 https://down.fongmi.eu.org/
-http://www.j9p.com/azrj/583019.html
+* 早期版本 http://www.j9p.com/azrj/583019.html
 ## 接口配置
 * http://肥猫.live
 * （定期弹二维码广告）http://pandown.pro/tvbox/tvbox.json
